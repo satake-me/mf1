@@ -1,0 +1,29 @@
+<section class="remote-card">
+  <p class="eyebrow">Remote mf1</p>
+  <h1>Catalogo carregado via Federation</h1>
+  <p class="summary">
+    Este repositorio contem apenas o micro frontend <code>mf1</code>. Ele pode ser executado
+    isoladamente em <code>localhost:4201</code> e consumido pelo shell na rota <code>/mf1</code>.
+  </p>
+
+  <div class="stats">
+    <article>
+      <span>Porta</span>
+      <strong>4201</strong>
+    </article>
+    <article>
+      <span>Usuarios simulados</span>
+      <strong>{{ activeUsers() }}</strong>
+    </article>
+  </div>
+
+  <div class="actions">
+    <button type="button" (click)="incrementUsers()">Atualizar contador local</button>
+  </div>
+
+  <ul class="highlights">
+    @for (item of highlights; track item) {
+      <li>{{ item }}</li>
+    }
+  </ul>
+</section>
